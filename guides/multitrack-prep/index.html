@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как подготовить мультитрек к сведению (FL Studio, Logic Pro) — ZEROUONE</title>
+<meta name="description" content="Пошаговый чеклист подготовки и экспорта мультитрека на сведение в FL Studio и Logic Pro: WAV 24-bit, BPM, тональность, отключение лимитеров на мастере.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://mixandmaster.guru/guides/multitrack-prep/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0E0E0D">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ZEROUONE · mixandmaster.guru">
+<meta property="og:url" content="https://mixandmaster.guru/guides/multitrack-prep/">
+<meta property="og:title" content="Как подготовить мультитрек к сведению (FL Studio и Logic Pro)">
+<meta property="og:description" content="Короткий чеклист экспорта дорожек на сведение: формат WAV 24-bit, headroom, названия, архив.">
+<meta property="og:image" content="https://mixandmaster.guru/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://mixandmaster.guru/" },
+        { "@type": "ListItem", "position": 2, "name": "Как подготовить мультитрек", "item": "https://mixandmaster.guru/guides/multitrack-prep/" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Как подготовить мультитрек к сведению в FL Studio и Logic Pro",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "inLanguage": "ru-RU",
+      "author": { "@type": "Person", "name": "Ярослав", "alternateName": "ZEROUONE", "url": "https://mixandmaster.guru/" },
+      "publisher": { "@type": "Person", "name": "Ярослав", "alternateName": "ZEROUONE" }
+    }
+  ]
+}
+</script>
+<style>
+:root { --bg:#0E0E0D; --surface:#161614; --ink:#FCFBFA; --ink-2:#D6D3CD; --muted:#9C9791; --line:#2C2B28; --accent:#FF5733; --accent-ink:#0E0E0D; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink-2); font:400 1.05rem/1.68 "Golos Text",sans-serif; }
+.wrap { max-width:900px; margin:0 auto; padding:0 clamp(16px,4vw,48px); }
+header { border-bottom:1px solid var(--line); background:rgba(14,14,13,.95); position:sticky; top:0; z-index:20; }
+.h-in { display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:4.25rem; flex-wrap:wrap; }
+.brand { display:inline-flex; align-items:center; gap:10px; color:var(--ink); font:500 .875rem/1 "JetBrains Mono",monospace; text-transform:uppercase; letter-spacing:.06em; text-decoration:none; }
+.dot { width:8px; height:8px; background:var(--accent); display:inline-block; box-shadow:0 0 10px var(--accent); }
+.mono { font-family:"JetBrains Mono",monospace; font-size:.875rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+.btn { display:inline-flex; align-items:center; gap:10px; padding:.8rem 1.45rem; font:500 .875rem/1.2 "JetBrains Mono",monospace; text-transform:uppercase; letter-spacing:.04em; text-decoration:none; border:1px solid transparent; }
+.btn-main { background:var(--accent); color:var(--accent-ink); }
+main { padding:clamp(40px,6vw,80px) 0; }
+.crumb { margin-bottom:24px; }
+.crumb a { color:var(--muted); text-decoration:none; }
+h1 { margin:12px 0 20px; color:var(--ink); font-size:clamp(1.9rem,3.8vw,3.2rem); line-height:1.06; letter-spacing:-.04em; }
+h2 { margin:36px 0 14px; color:var(--ink); font-size:1.5rem; letter-spacing:-.03em; border-top:1px solid var(--line); padding-top:24px; }
+.box { border:1px solid var(--line); background:var(--surface); padding:24px 28px; margin:28px 0; }
+ul, ol { padding-left:1.3rem; }
+li { margin-bottom:10px; }
+footer { border-top:1px solid var(--line); padding:32px 0 48px; }
+.links { display:flex; flex-wrap:wrap; gap:18px; }
+.links a { color:var(--ink-2); font:400 .875rem/1.4 "JetBrains Mono",monospace; text-decoration:underline; text-decoration-color:var(--accent); text-underline-offset:4px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap h-in">
+    <a class="brand" href="/"><span class="dot" aria-hidden="true"></span>ZEROUONE · MIXANDMASTER.GURU</a>
+    <a class="btn btn-main" href="https://t.me/zerouone01" target="_blank" rel="noopener noreferrer">Бесплатный разбор демки →</a>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb mono" aria-label="Хлебные крошки"><a href="/">Главная</a> / Гайд: подготовка мультитрека</nav>
+  <div class="mono" style="color:var(--accent)">STUDIO GUIDE · EXPORT CHECKLIST</div>
+  <h1>Как подготовить мультитрек к сведению</h1>
+  <p>Правильный экспорт экономит время и сразу даёт запас по качеству. Вот 6 правил, которые подходят для FL Studio, Logic Pro, Ableton и любой другой DAW.</p>
+
+  <h2>1. Технические параметры экспорта</h2>
+  <ul>
+    <li><strong>Формат:</strong> WAV, 24-bit (или 32-bit float), частота как в проекте — 44.1 kHz или 48 kHz.</li>
+    <li><strong>Синхронизация:</strong> все дорожки экспортируются строго с начала проекта (с <strong>0:00</strong>) и одинаковой длины.</li>
+    <li><strong>Мастер-канал:</strong> обязательно выключи лимитер, клиппер и максимайзер на мастере. Ни одна дорожка не должна клиппить выше 0 dBFS.</li>
+  </ul>
+
+  <h2>2. Что делать с обработками на вокале</h2>
+  <ul>
+    <li>Скидывай <strong>сухие дорожки</strong> без ревера, дилея и жёсткой компрессии (или приложи отдельно «мокрую» версию, если там важный креативный эффект).</li>
+    <li>Обязательно добавь в папку <strong>свою демку</strong> (как звучит у тебя сейчас) и 1–2 трека-референса.</li>
+  </ul>
+
+  <h2>3. Быстрый экспорт в FL Studio и Logic Pro</h2>
+  <div class="box">
+    <p><strong>FL Studio:</strong> назначь каждую дорожку на отдельный канал микшера → <code>File → Export → Wave file</code> → включи галочку <strong>Split mixer tracks</strong>, отключи обработки на Master.</p>
+    <p style="margin-bottom:0"><strong>Logic Pro:</strong> <code>File → Export → All Tracks as Audio Files</code> → 24-bit WAV, отключи <em>Include Volume/Pan Automation</em> на сухом вокале и проверь, что на Stereo Out нет лимитера.</p>
+  </div>
+
+  <h2>4. Названия, BPM и отправка</h2>
+  <ol>
+    <li>Назови дорожки понятно: <code>Beat</code>, <code>Lead_Verse</code>, <code>Lead_Chorus</code>, <code>Back_1</code>, <code>Adlibs</code>.</li>
+    <li>В названии папки укажи <strong>BPM и тональность</strong> (например: <code>TrackName_140BPM_Fmin</code>).</li>
+    <li>Упакуй в ZIP/RAR и отправь ссылкой (Google Drive / Яндекс Диск) или файлом в <a href="https://t.me/zerouone01" style="color:var(--ink)">Telegram @zerouone01</a>.</li>
+  </ol>
+
+  <div class="box" style="border-left:2px solid var(--accent)">
+    <div class="mono" style="color:var(--accent)">НЕ УВЕРЕН, ВСЁ ЛИ ПРАВИЛЬНО ВЫГРУЗИЛ?</div>
+    <p style="margin:10px 0 18px">Скинь демку или архив в Telegram — бесплатно послушаю исходники до оплаты и скажу, нужно ли что-то переэкспортировать.</p>
+    <a class="btn btn-main" href="https://t.me/zerouone01" target="_blank" rel="noopener noreferrer">Отправить на разбор →</a>
+  </div>
+</main>
+<footer>
+  <div class="wrap links">
+    <a href="/">← Сведение и мастеринг (Главная)</a>
+    <a href="/mastering/">Мастеринг онлайн ($20)</a>
+    <a href="/vocal-prep/">Подготовка вокала ($30)</a>
+    <a href="/dj/">DJ ZEROUONE</a>
+    <a href="/en/" hreflang="en">English Version</a>
+  </div>
+</footer>
+</body>
+</html>
